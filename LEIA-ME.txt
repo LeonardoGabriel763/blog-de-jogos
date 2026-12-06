@@ -1,0 +1,25 @@
+MEU BLOG GAMER — MODELO
+
+Arquivos:
+- index.html: estrutura e textos do blog
+- style.css: aparência e organização visual
+- script.js: funcionamento dos botões de curtir
+
+Para abrir:
+1. Extraia o arquivo ZIP.
+2. Abra a pasta "blog-gamer-modelo" no VS Code.
+3. Abra o arquivo index.html.
+4. Clique com o botão direito e escolha "Open with Live Server".
+   Se a extensão não estiver instalada, abra o index.html no navegador.
+
+Para colocar seu próprio logo:
+1. Salve sua imagem na pasta do projeto, por exemplo como logo.png.
+2. No index.html, localize <div class="logo">🎮</div>.
+3. Troque por <img class="logo-img" src="logo.png" alt="Logo do blog">.
+4. No style.css, adicione:
+   .logo-img { display:block; width:54px; height:54px; object-fit:contain; margin:0 auto 12px; }
+
+As imagens externas precisam de internet para aparecer.
+
+
+Personalização: a logo enviada foi adicionada como minha-logo.webp e o nome Leonardo aparece no cabeçalho, nos posts e no rodapé.

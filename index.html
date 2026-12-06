@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Blog Gamer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="logo">
+      <img src="minha-logo.webp" alt="Logo do blog gamer">
+    </div>
+    <h1>Blog Gamer do Leonardo</h1>
+    <p>Vou compartilhar novidades, dicas e curiosidades sobre o mundo dos jogos.</p>
+  </header>
+
+  <main class="conteudo">
+    <article class="post">
+      <div class="post-titulo">
+        <div class="icone-post">🕹️</div>
+        <h2>Meu primeiro post</h2>
+      </div>
+      <p class="autor">Por: Leonardo</p>
+      <p class="texto">
+        Bem-vindos ao meu novo blog! Aqui vou compartilhar notícias,
+        dicas, lançamentos e curiosidades sobre videogames. Se você
+        também gosta de jogos, este é o lugar certo!
+      </p>
+      <button class="curtir" id="curtir" type="button">❤️ <span id="contador">0</span></button>
+    </article>
+
+    <article class="post">
+      <div class="post-titulo">
+        <div class="icone-post">🎯</div>
+        <h2>Jogos que estão em destaque</h2>
+      </div>
+      <p class="autor">Por: Leonardo</p>
+      <p class="texto">
+        Minecraft, Fortnite e GTA são exemplos de jogos que conquistaram
+        muitos jogadores. Cada um oferece experiências diferentes,
+        desde construir mundos até explorar cidades e competir.
+      </p>
+      <button class="curtir" type="button" onclick="curtirPost(this)">❤️ <span>0</span></button>
+    </article>
+
+    <div class="imagem-destaque">
+      <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1000&q=85"
+           alt="Jogadores participando de um evento de videogames">
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 - Blog Gamer do Leonardo</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
